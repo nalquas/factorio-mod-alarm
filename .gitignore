@@ -66,3 +66,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Factorio mod zip
+alarm-meme-sound.zip

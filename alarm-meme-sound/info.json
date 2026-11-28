@@ -1,0 +1,9 @@
+{
+  "name": "alarm-meme-sound",
+  "version": "1.0.0",
+  "title": "Alarm Meme Sound",
+  "author": "nalquas",
+  "description": "Simple Factorio mod that replaces the destroyed structure sound and programmable speaker alarm with the German Alarm meme.",
+  "factorio_version": "2.1",
+  "dependencies": ["base"]
+}
