@@ -10,7 +10,7 @@ cd "$(dirname "$0")"
 echo "Creating ${ZIP_FILE}..."
 rm -f "${ZIP_FILE}"
 
-(cd "${MOD_DIR}" && zip -r "../${ZIP_FILE}" .)
+zip -r "${ZIP_FILE}" "${MOD_DIR}"
 
 echo "Done: ${ZIP_FILE}"
 unzip -l "${ZIP_FILE}"
